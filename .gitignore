@@ -1,0 +1,23 @@
+# Configurações do Banco de Dados (NUNCA envie senhas para o GitHub)
+includes/db.php
+
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
+
+# Arquivos de Log e Temporários
+*.log
+tmp/
+temp/
+
+# Arquivos de IDE (VS Code, Sublime, etc)
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Backups e arquivos ZIP
+*.zip
+*.rar
+*.bak
+*.sql.bak

@@ -1,0 +1,21 @@
+# Configuração para o Sistema ResiDRIS
+# Garante que o Apache processe arquivos PHP e gerencie o acesso
+
+# Desativar listagem de diretórios por segurança
+Options -Indexes
+
+# Definir os arquivos de índice padrão
+DirectoryIndex index.php login.php
+
+# Se o módulo de reescrita estiver disponível, garantir que não interfira em subpastas
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    # Não definimos RewriteBase para permitir que o Apache detecte automaticamente a pasta
+</IfModule>
+
+# Garantir que o tipo de conteúdo PHP seja reconhecido (útil em alguns servidores Unix)
+<FilesMatch "\.php$">
+    <IfModule mod_mime.c>
+        AddType application/x-httpd-php .php
+    </IfModule>
+</FilesMatch>
